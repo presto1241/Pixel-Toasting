@@ -1,0 +1,26 @@
+# ninja log v7
+1	291	1781078898085564369	CMakeFiles/PixelToaster.dir/third_party/pixeltoaster/PixelToaster.cpp.o	cf8017bf194f8f94
+292	325	1781078898377158788	libPixelToaster.a	af1bf13c3c89b21
+2	1112	1781082177068321734	CMakeFiles/PixelToasting.dir/src/camera.cpp.o	d4fff96953e3d28b
+2	1514	1781081636945661766	CMakeFiles/PixelToasting.dir/src/main.cpp.o	8cb0c7ed9809ecdc
+1112	1235	1781082178178314858	PixelToasting	e880c64fdc122a17
+2	1448	1781114919840372406	CMakeFiles/PixelToasting.dir/src/main.cpp.o	8cb0c7ed9809ecdc
+1448	1564	1781114921286362451	PixelToasting	e880c64fdc122a17
+1	1452	1781115289644830778	CMakeFiles/PixelToasting.dir/src/main.cpp.o	8cb0c7ed9809ecdc
+1452	1571	1781115291095820812	PixelToasting	e880c64fdc122a17
+2	1478	1781115314107662761	CMakeFiles/PixelToasting.dir/src/main.cpp.o	8cb0c7ed9809ecdc
+1478	1596	1781115315583652624	PixelToasting	e880c64fdc122a17
+2	1473	1781115336398509663	CMakeFiles/PixelToasting.dir/src/main.cpp.o	8cb0c7ed9809ecdc
+1473	1594	1781115337869499560	PixelToasting	e880c64fdc122a17
+2	1510	1781115809005263689	CMakeFiles/PixelToasting.dir/src/main.cpp.o	8cb0c7ed9809ecdc
+1510	1628	1781115810513253332	PixelToasting	e880c64fdc122a17
+1	1478	1781115846719004662	CMakeFiles/PixelToasting.dir/src/main.cpp.o	8cb0c7ed9809ecdc
+1478	1594	1781115848195994518	PixelToasting	e880c64fdc122a17
+2	1467	1781115913501545985	CMakeFiles/PixelToasting.dir/src/main.cpp.o	8cb0c7ed9809ecdc
+1467	1589	1781115914966535923	PixelToasting	e880c64fdc122a17
+2	1466	1781116115862158083	CMakeFiles/PixelToasting.dir/src/main.cpp.o	8cb0c7ed9809ecdc
+1466	1587	1781116117326148085	PixelToasting	e880c64fdc122a17
+2	1509	1781116600384849402	CMakeFiles/PixelToasting.dir/src/main.cpp.o	8cb0c7ed9809ecdc
+1509	1634	1781116601891839111	PixelToasting	e880c64fdc122a17
+2	15	1781116838618222567	CMakeFiles/PixelToasting.dir/src/main.cpp.o	8cb0c7ed9809ecdc
+15	139	1781116838631222479	PixelToasting	e880c64fdc122a17
