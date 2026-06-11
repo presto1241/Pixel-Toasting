@@ -13,6 +13,8 @@ add_executable(PixelToasting
     src/main.cpp 
     src/camera.cpp
     src/camera.h
+    src/inputListener.cpp
+    src/inputListener.h
     )
 
 target_link_libraries(PixelToasting PRIVATE PixelToaster X11 Eigen3::Eigen)
